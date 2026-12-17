@@ -4,3 +4,6 @@ dist/
 .prisma/
 coverage/
 *.tsbuildinfo
+
+# prototype save data
+game/data/

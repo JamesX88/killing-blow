@@ -1,0 +1,11 @@
+{
+  "name": "killing-blow-prototype",
+  "private": true,
+  "type": "module",
+  "description": "Smallest playable Killing Blow: shared boss HP, last hit wins KB. Zero dependencies.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/game.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
